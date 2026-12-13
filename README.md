@@ -14,4 +14,3 @@ Both notebooks use Python, Qiskit, Matplotlib and the ideal `AerSimulator` with 
 pip install -r requirements.txt
 jupyter notebook
 ```
-`build.py` generates the notebooks; the GitHub Action in `.github/workflows` executes them and stores the outputs and plots.
